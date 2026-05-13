@@ -1,10 +1,10 @@
 spring:
   application:
-    name: otel-dummy
+    name: spring-boot-otel-app
 
 otel:
   service:
-    name: my-spring-service
+    name: spring-boot-otel-app
 
   exporter:
     otlp:
